@@ -1,0 +1,5 @@
+|not_gate
+X => Y.DATAIN
+Y <= X.DB_MAX_OUTPUT_PORT_TYPE
+
+
