@@ -28,6 +28,8 @@ xnor_gate/
 ```
 
 Quartus-generated reports and database files are kept with the project files.
+The category folders at the project root retain the original screenshot paths;
+the complete set is also grouped under `images/`.
 
 ## Screenshots
 
