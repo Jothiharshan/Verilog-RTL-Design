@@ -1,0 +1,6 @@
+|nand_gate
+Z <= Z~0.DB_MAX_OUTPUT_PORT_TYPE
+X => Z~0.IN0
+Y => Z~0.IN1
+
+
