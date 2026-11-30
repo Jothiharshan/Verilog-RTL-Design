@@ -12,16 +12,17 @@ nand_gate/
 ├── nand_gate.qsf
 ├── nand_gate.vwf
 ├── nand_gate.vcd
-├── Simulation/
-│   └── nand-gate-simulation-waveform.png
-├── RTL_Viewer/
-│   └── nand-gate-rtl-viewer.png
-├── Power_Analysis/
-│   └── nand-gate-power-report.png
-├── Compilation/
-│   └── nand-gate-compilation-summary.png
-├── Timing_Analysis/
-│   └── nand-gate-timing-analysis.png
+├── images/
+│   ├── Simulation/
+│   │   └── nand-gate-simulation-waveform.png
+│   ├── RTL_Viewer/
+│   │   └── nand-gate-rtl-viewer.png
+│   ├── Power_Analysis/
+│   │   └── nand-gate-power-report.png
+│   ├── Compilation/
+│   │   └── nand-gate-compilation-summary.png
+│   └── Timing_Analysis/
+│       └── nand-gate-timing-analysis.png
 ├── db/
 └── incremental_db/
 ```
@@ -30,8 +31,8 @@ Quartus-generated reports and database files are kept with the project files.
 
 ## Screenshots
 
-- [Simulation waveform](./Simulation/nand-gate-simulation-waveform.png)
-- [RTL viewer](./RTL_Viewer/nand-gate-rtl-viewer.png)
-- [Power analysis](./Power_Analysis/nand-gate-power-report.png)
-- [Compilation summary](./Compilation/nand-gate-compilation-summary.png)
-- [Timing analysis](./Timing_Analysis/nand-gate-timing-analysis.png)
+- [Simulation waveform](./images/Simulation/nand-gate-simulation-waveform.png)
+- [RTL viewer](./images/RTL_Viewer/nand-gate-rtl-viewer.png)
+- [Power analysis](./images/Power_Analysis/nand-gate-power-report.png)
+- [Compilation summary](./images/Compilation/nand-gate-compilation-summary.png)
+- [Timing analysis](./images/Timing_Analysis/nand-gate-timing-analysis.png)

@@ -12,16 +12,17 @@ not_gate/
 ├── not_gate.qsf
 ├── not_gate.vwf
 ├── not_gate.vcd
-├── Simulation/
-│   └── not-gate-simulation-waveform.png
-├── RTL_Viewer/
-│   └── not-gate-rtl-viewer.png
-├── Power_Analysis/
-│   └── not-gate-power-report.png
-├── Compilation/
-│   └── not-gate-compilation-summary.png
-├── Timing_Analysis/
-│   └── not-gate-timing-analysis.png
+├── images/
+│   ├── Simulation/
+│   │   └── not-gate-simulation-waveform.png
+│   ├── RTL_Viewer/
+│   │   └── not-gate-rtl-viewer.png
+│   ├── Power_Analysis/
+│   │   └── not-gate-power-report.png
+│   ├── Compilation/
+│   │   └── not-gate-compilation-summary.png
+│   └── Timing_Analysis/
+│       └── not-gate-timing-analysis.png
 ├── db/
 └── incremental_db/
 ```
@@ -30,8 +31,8 @@ Quartus-generated reports and database files are kept with the project files.
 
 ## Screenshots
 
-- [Simulation waveform](./Simulation/not-gate-simulation-waveform.png)
-- [RTL viewer](./RTL_Viewer/not-gate-rtl-viewer.png)
-- [Power analysis](./Power_Analysis/not-gate-power-report.png)
-- [Compilation summary](./Compilation/not-gate-compilation-summary.png)
-- [Timing analysis](./Timing_Analysis/not-gate-timing-analysis.png)
+- [Simulation waveform](./images/Simulation/not-gate-simulation-waveform.png)
+- [RTL viewer](./images/RTL_Viewer/not-gate-rtl-viewer.png)
+- [Power analysis](./images/Power_Analysis/not-gate-power-report.png)
+- [Compilation summary](./images/Compilation/not-gate-compilation-summary.png)
+- [Timing analysis](./images/Timing_Analysis/not-gate-timing-analysis.png)

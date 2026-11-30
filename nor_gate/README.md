@@ -12,16 +12,17 @@ nor_gate/
 ├── nor_gate.qsf
 ├── nor_gate.vwf
 ├── nor_gate.vcd
-├── Simulation/
-│   └── nor-gate-simulation-waveform.png
-├── RTL_Viewer/
-│   └── nor-gate-rtl-viewer.png
-├── Power_Analysis/
-│   └── nor-gate-power-report.png
-├── Compilation/
-│   └── nor-gate-compilation-summary.png
-├── Timing_Analysis/
-│   └── nor-gate-timing-analysis.png
+├── images/
+│   ├── Simulation/
+│   │   └── nor-gate-simulation-waveform.png
+│   ├── RTL_Viewer/
+│   │   └── nor-gate-rtl-viewer.png
+│   ├── Power_Analysis/
+│   │   └── nor-gate-power-report.png
+│   ├── Compilation/
+│   │   └── nor-gate-compilation-summary.png
+│   └── Timing_Analysis/
+│       └── nor-gate-timing-analysis.png
 ├── db/
 └── incremental_db/
 ```
@@ -30,8 +31,8 @@ Quartus-generated reports and database files are kept with the project files.
 
 ## Screenshots
 
-- [Simulation waveform](./Simulation/nor-gate-simulation-waveform.png)
-- [RTL viewer](./RTL_Viewer/nor-gate-rtl-viewer.png)
-- [Power analysis](./Power_Analysis/nor-gate-power-report.png)
-- [Compilation summary](./Compilation/nor-gate-compilation-summary.png)
-- [Timing analysis](./Timing_Analysis/nor-gate-timing-analysis.png)
+- [Simulation waveform](./images/Simulation/nor-gate-simulation-waveform.png)
+- [RTL viewer](./images/RTL_Viewer/nor-gate-rtl-viewer.png)
+- [Power analysis](./images/Power_Analysis/nor-gate-power-report.png)
+- [Compilation summary](./images/Compilation/nor-gate-compilation-summary.png)
+- [Timing analysis](./images/Timing_Analysis/nor-gate-timing-analysis.png)
