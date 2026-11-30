@@ -1,0 +1,6 @@
+|nor_gate
+J => L~0.IN0
+K => L~0.IN1
+L <= L~0.DB_MAX_OUTPUT_PORT_TYPE
+
+
