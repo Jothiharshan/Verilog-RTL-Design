@@ -1,0 +1,265 @@
+PowerPlay Power Analyzer report for mux41
+Wed Dec 02 01:35:14 2026
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. PowerPlay Power Analyzer Summary
+  3. PowerPlay Power Analyzer Settings
+  4. PowerPlay Power Analyzer Generated Files
+  5. PowerPlay Power Analyzer Simulation Files Read
+  6. Operating Conditions Used
+  7. Thermal Power Dissipation by Block
+  8. Thermal Power Dissipation by Block Type
+  9. Thermal Power Dissipation by Hierarchy
+ 10. Core Dynamic Thermal Power Dissipation by Clock Domain
+ 11. Current Drawn from Voltage Supplies Summary
+ 12. VCCIO Supply Current Drawn by I/O Bank
+ 13. VCCIO Supply Current Drawn by Voltage
+ 14. Confidence Metric Details
+ 15. Signal Activities
+ 16. PowerPlay Power Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------------------------------------+
+; PowerPlay Power Analyzer Summary                                                                    ;
++----------------------------------------+------------------------------------------------------------+
+; PowerPlay Power Analyzer Status        ; Successful - Wed Dec 02 01:35:14 2026                      ;
+; Quartus II Version                     ; 9.1 Build 222 10/21/2009 SJ Web Edition                    ;
+; Revision Name                          ; mux41                                                      ;
+; Top-level Entity Name                  ; mux41                                                      ;
+; Family                                 ; Cyclone II                                                 ;
+; Device                                 ; EP2C5F256C6                                                ;
+; Power Models                           ; Final                                                      ;
+; Total Thermal Power Dissipation        ; 38.88 mW                                                   ;
+; Core Dynamic Thermal Power Dissipation ; 0.97 mW                                                    ;
+; Core Static Thermal Power Dissipation  ; 18.02 mW                                                   ;
+; I/O Thermal Power Dissipation          ; 19.89 mW                                                   ;
+; Power Estimation Confidence            ; Medium: user provided moderately complete toggle rate data ;
++----------------------------------------+------------------------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------+
+; PowerPlay Power Analyzer Settings                                                                      ;
++----------------------------------------------------------------------------+-----------+---------------+
+; Option                                                                     ; Setting   ; Default Value ;
++----------------------------------------------------------------------------+-----------+---------------+
+; Use smart compilation                                                      ; Off       ; Off           ;
+; Enable parallel Assembler and TimeQuest Timing Analyzer during compilation ; On        ; On            ;
+; Enable compact report table                                                ; Off       ; Off           ;
+; Use Input Files                                                            ; On        ; Off           ;
+; Output Signal Activity File name                                           ; mux41.saf ;               ;
+; Default Power Toggle Rate                                                  ; 12.5%     ; 12.5%         ;
+; Default Power Input I/O Toggle Rate                                        ; 12.5%     ; 12.5%         ;
+; Use vectorless estimation                                                  ; On        ; On            ;
+; Filter Glitches in VCD File Reader                                         ; On        ; On            ;
+; Power Analyzer Report Signal Activity                                      ; Off       ; Off           ;
+; Power Analyzer Report Power Dissipation                                    ; Off       ; Off           ;
+; Device Power Characteristics                                               ; TYPICAL   ; TYPICAL       ;
+; Automatically Compute Junction Temperature                                 ; On        ; On            ;
+; Specified Junction Temperature                                             ; 25        ; 25            ;
+; Ambient Temperature                                                        ; 25        ; 25            ;
+; Use Custom Cooling Solution                                                ; Off       ; Off           ;
+; Board Temperature                                                          ; 25        ; 25            ;
++----------------------------------------------------------------------------+-----------+---------------+
+
+
++----------------------------------------------------------------------------------+
+; PowerPlay Power Analyzer Generated Files                                         ;
++----------------------------------------------------------------------+-----------+
+; Description                                                          ; Filename  ;
++----------------------------------------------------------------------+-----------+
+; Output Signal Activity File -- activities used during power analysis ; mux41.saf ;
++----------------------------------------------------------------------+-----------+
+
+
++-------------------------------------------------------------------------------------------------+
+; PowerPlay Power Analyzer Simulation Files Read                                                  ;
++---------+-----------+-----------+--------+----------------+--------------+-----------+----------+
+; File ID ; File Name ; File Type ; Entity ; VCD Start Time ; VCD End Time ; Unknown % ; Toggle % ;
++---------+-----------+-----------+--------+----------------+--------------+-----------+----------+
+; f1      ; mux41.vcd ; VCD       ; |mux41 ; N/A            ; N/A          ; 0.0%      ; 100.0%   ;
++---------+-----------+-----------+--------+----------------+--------------+-----------+----------+
+
+
++-------------------------------------------------------------------------+
+; Operating Conditions Used                                               ;
++---------------------------------------------+---------------------------+
+; Setting                                     ; Value                     ;
++---------------------------------------------+---------------------------+
+; Device power characteristics                ; Typical                   ;
+;                                             ;                           ;
+; Voltages                                    ;                           ;
+;     VCCINT                                  ; 1.20 V                    ;
+;     3.3-V LVTTL I/O Standard                ; 3.3 V                     ;
+;                                             ;                           ;
+; Auto computed junction temperature          ; 25.5 degrees Celsius      ;
+;     Ambient temperature                     ; 25.0 degrees Celsius      ;
+;     Junction-to-Case thermal resistance     ; 8.70 degrees Celsius/Watt ;
+;     Case-to-Heat Sink thermal resistance    ; 0.10 degrees Celsius/Watt ;
+;     Heat Sink-to-Ambient thermal resistance ; 4.30 degrees Celsius/Watt ;
+;                                             ;                           ;
+; Board model used                            ; None                      ;
++---------------------------------------------+---------------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Block                                                                                                           ;
++------------+------------+---------------------+-----------------------------+--------------------------------+-------------------------------+
+; Block Name ; Block Type ; Total Thermal Power ; Block Thermal Dynamic Power ; Block Thermal Static Power (1) ; Routing Thermal Dynamic Power ;
++------------+------------+---------------------+-----------------------------+--------------------------------+-------------------------------+
+(1) The "Thermal Power Dissipation by Block" Table has been hidden. To show this table, please select the "Write power dissipation by block to report file" option under "PowerPlay Power Analyzer Settings".
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Block Type                                                                                                                                                                           ;
++--------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+; Block Type         ; Total Thermal Power by Block Type ; Block Thermal Dynamic Power ; Block Thermal Static Power (1) ; Routing Thermal Dynamic Power ; Block Average Toggle Rate (millions of transitions / sec) ;
++--------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+; I/O                ; 9.74 mW                           ; 8.11 mW                     ; 1.18 mW                        ; 0.44 mW                       ;   79.687                                                  ;
+; Combinational cell ; 0.53 mW                           ; 0.10 mW                     ; --                             ; 0.43 mW                       ;  197.946                                                  ;
++--------------------+-----------------------------------+-----------------------------+--------------------------------+-------------------------------+-----------------------------------------------------------+
+(1) The "Block Thermal Static Power" for all block types except Pins and the Voltage Regulator, if one exists, is part of the "Core Static Thermal Power Dissipation" value found on the PowerPlay Power Analyzer-->Summary report panel. The "Core Static Thermal Power Dissipation" also contains the thermal static power dissipated by the routing.
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Thermal Power Dissipation by Hierarchy                                                                                                                                                            ;
++----------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+---------------------+
+; Compilation Hierarchy Node ; Total Thermal Power by Hierarchy (1) ; Block Thermal Dynamic Power (1) ; Block Thermal Static Power (1)(2) ; Routing Thermal Dynamic Power (1) ; Full Hierarchy Name ;
++----------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+---------------------+
+; |mux41                     ; 10.27 mW (10.27 mW)                  ; 8.21 mW (8.21 mW)               ; 1.18 mW (1.18 mW)                 ; 0.87 mW (0.87 mW)                 ; |mux41              ;
++----------------------------+--------------------------------------+---------------------------------+-----------------------------------+-----------------------------------+---------------------+
+(1) Value in parentheses is the power consumed at that level of hierarchy. Value not in parentheses is the power consumed at that level of hierarchy plus the power consumed by all levels of hierarchy below it.
+
+(2) The "Block Thermal Static Power" for all levels of hierarchy except the top-level hierarchy is part of the "Core Static Thermal Power Dissipation" value found on the PowerPlay Power Analyzer-->Summary report panel. The "Core Static Thermal Power Dissipation" also contains the thermal static power dissipated by the routing.
+
+
++--------------------------------------------------------------------+
+; Core Dynamic Thermal Power Dissipation by Clock Domain             ;
++-----------------+-----------------------+--------------------------+
+; Clock Domain    ; Clock Frequency (MHz) ; Total Core Dynamic Power ;
++-----------------+-----------------------+--------------------------+
+; No clock domain ; 0.00                  ; 0.97                     ;
++-----------------+-----------------------+--------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; Current Drawn from Voltage Supplies Summary                                                                                        ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; Voltage Supply ; Total Current Drawn (1) ; Dynamic Current Drawn (1) ; Static Current Drawn (1) ; Minimum Power Supply Current (2) ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; VCCINT         ; 17.08 mA                ; 1.45 mA                   ; 15.64 mA                 ; 17.08 mA                         ;
+; VCCIO          ; 5.46 mA                 ; 2.11 mA                   ; 3.34 mA                  ; 5.46 mA                          ;
++----------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+(1) Currents reported in columns "Total Current Drawn", "Dynamic Current Drawn", and "Static Current Drawn" are sufficient for user operation of the device.  
+(2) Currents reported in column "Minimum Power Supply Current" are sufficient for  power-up, configuration, and user operation of the device.
+
+
++-----------------------------------------------------------------------------------------------+
+; VCCIO Supply Current Drawn by I/O Bank                                                        ;
++----------+---------------+---------------------+-----------------------+----------------------+
+; I/O Bank ; VCCIO Voltage ; Total Current Drawn ; Dynamic Current Drawn ; Static Current Drawn ;
++----------+---------------+---------------------+-----------------------+----------------------+
+; 1        ; 3.3V          ; 1.04 mA             ; 0.17 mA               ; 0.87 mA              ;
+; 2        ; 3.3V          ; 0.88 mA             ; 0.06 mA               ; 0.82 mA              ;
+; 3        ; 3.3V          ; 2.58 mA             ; 1.75 mA               ; 0.83 mA              ;
+; 4        ; 3.3V          ; 0.96 mA             ; 0.13 mA               ; 0.83 mA              ;
++----------+---------------+---------------------+-----------------------+----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; VCCIO Supply Current Drawn by Voltage                                                                                             ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; VCCIO Voltage ; Total Current Drawn (1) ; Dynamic Current Drawn (1) ; Static Current Drawn (1) ; Minimum Power Supply Current (2) ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+; 3.3V          ; 5.46 mA                 ; 2.11 mA                   ; 3.34 mA                  ; 5.46 mA                          ;
++---------------+-------------------------+---------------------------+--------------------------+----------------------------------+
+(1) Currents reported in columns "Total Current Drawn", "Dynamic Current Drawn", and "Static Current Drawn" are sufficient for user operation of the device.  
+(2) Currents reported in column "Minimum Power Supply Current" are sufficient for  power-up, configuration, and user operation of the device.
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------+
+; Confidence Metric Details                                                                                                                   ;
++----------------------------------------------------------------------------------------+-----------+-----------+------------+---------------+
+; Data Source                                                                            ; Total     ; Pin       ; Registered ; Combinational ;
++----------------------------------------------------------------------------------------+-----------+-----------+------------+---------------+
+; Simulation (from file)                                                                 ;           ;           ;            ;               ;
+;     -- Simulation time nodes in unknown state                                          ; 0.0%      ;           ;            ;               ;
+;     -- Number of signals with Toggle Rate from Simulation                              ; 7 (58.3%) ; 7 (70.0%) ; 0 (100.0%) ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Simulation                       ; 7 (58.3%) ; 7 (70.0%) ; 0 (100.0%) ; 0 (0.0%)      ;
+;                                                                                        ;           ;           ;            ;               ;
+; Node, entity or clock assignment                                                       ;           ;           ;            ;               ;
+;     -- Number of signals with Toggle Rate from Node, entity or clock assignment        ; 0 (0.0%)  ; 0 (0.0%)  ; 0 (100.0%) ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Node, entity or clock assignment ; 0 (0.0%)  ; 0 (0.0%)  ; 0 (100.0%) ; 0 (0.0%)      ;
+;                                                                                        ;           ;           ;            ;               ;
+; Vectorless estimation                                                                  ;           ;           ;            ;               ;
+;     -- Number of signals with Toggle Rate from Vectorless estimation                   ; 3 (25.0%) ; 1 (10.0%) ; 0 (100.0%) ; 2 (100.0%)    ;
+;     -- Number of signals with Zero toggle rate, from Vectorless estimation             ; 1 (8.3%)  ; 1 (10.0%) ; 0 (100.0%) ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Vectorless estimation            ; 3 (25.0%) ; 1 (10.0%) ; 0 (100.0%) ; 2 (100.0%)    ;
+;                                                                                        ;           ;           ;            ;               ;
+; Default assignment                                                                     ;           ;           ;            ;               ;
+;     -- Number of signals with Toggle Rate from Default assignment                      ; 0 (0.0%)  ; 0 (0.0%)  ; 0 (100.0%) ; 0 (0.0%)      ;
+;     -- Number of signals with Static Probability from Default assignment               ; 2 (16.7%) ; 2 (20.0%) ; 0 (100.0%) ; 0 (0.0%)      ;
+;                                                                                        ;           ;           ;            ;               ;
+; Assumed 0                                                                              ;           ;           ;            ;               ;
+;     -- Number of signals with Toggle Rate assumed 0                                    ; 2 (16.7%) ; 2 (20.0%) ; 0 (100.0%) ; 0 (0.0%)      ;
++----------------------------------------------------------------------------------------+-----------+-----------+------------+---------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Activities                                                                                                                                   ;
++--------+------+---------------------------------------------+-----------------------------+--------------------+------------------------------------+
+; Signal ; Type ; Toggle Rate (millions of transitions / sec) ; Toggle Rate Data Source (1) ; Static Probability ; Static Probability Data Source (1) ;
++--------+------+---------------------------------------------+-----------------------------+--------------------+------------------------------------+
+(1) The "Signal Activity" Table has been hidden. To show this table, please select the "Write signal activities to report file" option under "PowerPlay Power Analyzer Settings".
+
+
++-----------------------------------+
+; PowerPlay Power Analyzer Messages ;
++-----------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II PowerPlay Power Analyzer
+    Info: Version 9.1 Build 222 10/21/2009 SJ Web Edition
+    Info: Processing started: Wed Dec 02 01:35:14 2026
+Info: Command: quartus_pow --read_settings_files=on --write_settings_files=off mux41 -c mux41
+Info: Starting scan of VCD file mux41.vcd (0 ns to End of File) for signal static probabilities and transition densities
+Info: Finished scan of VCD file mux41.vcd (0 ns to End of File) for signal static probabilities and transition densities
+Info: Starting Vectorless Power Activity Estimation
+Info: Completed Vectorless Power Activity Estimation
+Info: Created Signal Activity File mux41.saf
+Info: Detailed signal activity file source information is not written to output Signal Activity File.
+Warning: No board thermal model was selected.  Analyzing without board thermal modeling.
+Warning: Found 1 output pins without output pin load capacitance assignment
+    Warning: Pin "y" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for Power Estimation
+Info: Average toggle rate for this design is 92.827 millions of transitions / sec
+Info: Total thermal power estimate for the design is 38.88 mW
+Info: Quartus II PowerPlay Power Analyzer was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 199 megabytes
+    Info: Processing ended: Wed Dec 02 01:35:14 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:01
+
+

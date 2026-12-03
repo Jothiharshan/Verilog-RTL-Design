@@ -1,0 +1,12 @@
+PowerPlay Power Analyzer Status : Successful - Wed Dec 02 01:35:14 2026
+Quartus II Version : 9.1 Build 222 10/21/2009 SJ Web Edition
+Revision Name : mux41
+Top-level Entity Name : mux41
+Family : Cyclone II
+Device : EP2C5F256C6
+Power Models : Final
+Total Thermal Power Dissipation : 38.88 mW
+Core Dynamic Thermal Power Dissipation : 0.97 mW
+Core Static Thermal Power Dissipation : 18.02 mW
+I/O Thermal Power Dissipation : 19.89 mW
+Power Estimation Confidence : Medium: user provided moderately complete toggle rate data

@@ -1,0 +1,193 @@
+Simulator report for half_adder
+Tue Dec 01 23:44:32 2026
+Quartus II Version 9.1 Build 222 10/21/2009 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Simulation Signal Activity
+  6. Coverage Summary
+  7. Complete 1/0-Value Coverage
+  8. Missing 1-Value Coverage
+  9. Missing 0-Value Coverage
+ 10. Simulator INI Usage
+ 11. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 6 nodes      ;
+; Simulation Coverage         ;     100.00 % ;
+; Total Number of Transitions ; 638          ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone II   ;
++-----------------------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                          ;
++--------------------------------------------------------------------------------------------+----------------+---------------+
+; Option                                                                                     ; Setting        ; Default Value ;
++--------------------------------------------------------------------------------------------+----------------+---------------+
+; Simulation mode                                                                            ; Functional     ; Timing        ;
+; Start time                                                                                 ; 0 ns           ; 0 ns          ;
+; Simulation results format                                                                  ; CVWF           ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On             ; On            ;
+; Check outputs                                                                              ; Off            ; Off           ;
+; Report simulation coverage                                                                 ; On             ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On             ; On            ;
+; Display missing 1-value coverage report                                                    ; On             ; On            ;
+; Display missing 0-value coverage report                                                    ; On             ; On            ;
+; Detect setup and hold time violations                                                      ; Off            ; Off           ;
+; Detect glitches                                                                            ; Off            ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off            ; Off           ;
+; Generate Signal Activity File                                                              ; On             ; Off           ;
+; Signal Activity File output destination                                                    ; half_adder.saf ;               ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; On             ; Off           ;
+; VCD File for PowerPlay Power Analyzer output destination                                   ; half_adder.vcd ;               ;
+; Group bus channels in simulation results                                                   ; Off            ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On             ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE     ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off            ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; On             ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto           ; Auto          ;
++--------------------------------------------------------------------------------------------+----------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II to view the waveform report data.
+
+
+Start time : 0 ps
+End time : 1.0 us
+Time duration : 1.0 us
+
++-------------------------------------------------------------------------------------------------------------------------------+
+; Simulation Signal Activity                                                                                                    ;
++---------------------+---------------------+------------------+--------------+--------------------+----------------------------+
+; Node Name           ; Output Port Name    ; Output Port Type ; Toggle Count ; VCC Value Duration ; X (Unknown) Value Duration ;
++---------------------+---------------------+------------------+--------------+--------------------+----------------------------+
+; |half_adder|sum~0   ; |half_adder|sum~0   ; out0             ;      104.0   ; 520.0 ns           ; 0 ps                       ;
+; |half_adder|carry~0 ; |half_adder|carry~0 ; out0             ;       63.0   ; 205.0 ns           ; 0 ps                       ;
+; |half_adder|A       ; |half_adder|A       ; out              ;      105.0   ; 495.0 ns           ; 0 ps                       ;
+; |half_adder|B       ; |half_adder|B       ; out              ;       89.0   ; 435.0 ns           ; 0 ps                       ;
+; |half_adder|sum     ; |half_adder|sum     ; pin_out          ;      104.0   ; 520.0 ns           ; 0 ps                       ;
+; |half_adder|carry   ; |half_adder|carry   ; pin_out          ;       63.0   ; 205.0 ns           ; 0 ps                       ;
++---------------------+---------------------+------------------+--------------+--------------------+----------------------------+
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;     100.00 % ;
+; Total nodes checked                                 ; 6            ;
+; Total output ports checked                          ; 6            ;
+; Total output ports with complete 1/0-value coverage ; 6            ;
+; Total output ports with no 1/0-value coverage       ; 0            ;
+; Total output ports with no 1-value coverage         ; 0            ;
+; Total output ports with no 0-value coverage         ; 0            ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++--------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                  ;
++---------------------+---------------------+------------------+
+; Node Name           ; Output Port Name    ; Output Port Type ;
++---------------------+---------------------+------------------+
+; |half_adder|sum~0   ; |half_adder|sum~0   ; out0             ;
+; |half_adder|carry~0 ; |half_adder|carry~0 ; out0             ;
+; |half_adder|A       ; |half_adder|A       ; out              ;
+; |half_adder|B       ; |half_adder|B       ; out              ;
+; |half_adder|sum     ; |half_adder|sum     ; pin_out          ;
+; |half_adder|carry   ; |half_adder|carry   ; pin_out          ;
++---------------------+---------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++-------------------------------------------------+
+; Missing 1-Value Coverage                        ;
++-----------+------------------+------------------+
+; Node Name ; Output Port Name ; Output Port Type ;
++-----------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++-------------------------------------------------+
+; Missing 0-Value Coverage                        ;
++-----------+------------------+------------------+
+; Node Name ; Output Port Name ; Output Port Type ;
++-----------+------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II Simulator
+    Info: Version 9.1 Build 222 10/21/2009 SJ Web Edition
+    Info: Processing started: Tue Dec 01 23:44:32 2026
+Info: Command: quartus_sim --read_settings_files=on --write_settings_files=off half_adder -c half_adder
+Info: Using vector source file "C:/Users/maste/Desktop/Verilog-RTL/half_adder.vwf"
+Info: Overwriting simulation input file with simulation results
+    Info: A backup of half_adder.vwf called half_adder.sim_ori.vwf has been created in the db folder
+Warning: Cannot find channels in vector source file for the following output ports - channels are required for VCD file generation for PowerPlay Power Analyzer
+    Warning: Output port: "|half_adder|sum~0"
+    Warning: Output port: "|half_adder|carry~0"
+Info: Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info: Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info: Simulation partitioned into 1 sub-simulations
+Info: Created Signal Activity File C:/Users/maste/Desktop/Verilog-RTL/half_adder.saf
+Info: Simulation coverage is     100.00 %
+Info: Number of transitions in simulation is 638
+Info: Vector file half_adder.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Created VCD File C:/Users/maste/Desktop/Verilog-RTL/half_adder.vcd
+Info: Quartus II Simulator was successful. 0 errors, 3 warnings
+    Info: Peak virtual memory: 146 megabytes
+    Info: Processing ended: Tue Dec 01 23:44:32 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

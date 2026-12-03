@@ -1,0 +1,15 @@
+|decoder24
+a => y2~0.IN0
+a => y3~0.IN0
+a => y0~0.IN0
+a => y1~0.IN0
+b => y1~0.IN1
+b => y3~0.IN1
+b => y0~0.IN1
+b => y2~0.IN1
+y0 <= y0~0.DB_MAX_OUTPUT_PORT_TYPE
+y1 <= y1~0.DB_MAX_OUTPUT_PORT_TYPE
+y2 <= y2~0.DB_MAX_OUTPUT_PORT_TYPE
+y3 <= y3~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

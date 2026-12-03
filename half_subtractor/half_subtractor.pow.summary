@@ -1,0 +1,12 @@
+PowerPlay Power Analyzer Status : Successful - Wed Dec 02 00:43:03 2026
+Quartus II Version : 9.1 Build 222 10/21/2009 SJ Web Edition
+Revision Name : half_subtractor
+Top-level Entity Name : half_subtractor
+Family : Cyclone II
+Device : EP2C5F256C6
+Power Models : Final
+Total Thermal Power Dissipation : 40.42 mW
+Core Dynamic Thermal Power Dissipation : 0.22 mW
+Core Static Thermal Power Dissipation : 18.02 mW
+I/O Thermal Power Dissipation : 22.18 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

@@ -1,0 +1,19 @@
+|encoder83
+a => ~NO_FANOUT~
+b => z~0.IN0
+c => y~0.IN0
+d => y~0.IN1
+d => z~0.IN1
+e => x~0.IN0
+f => x~0.IN1
+f => z~1.IN1
+g => x~1.IN1
+g => y~1.IN1
+h => x~2.IN1
+h => y~2.IN1
+h => z~2.IN1
+x <= x~2.DB_MAX_OUTPUT_PORT_TYPE
+y <= y~2.DB_MAX_OUTPUT_PORT_TYPE
+z <= z~2.DB_MAX_OUTPUT_PORT_TYPE
+
+

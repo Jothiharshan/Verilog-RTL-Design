@@ -1,0 +1,12 @@
+PowerPlay Power Analyzer Status : Successful - Wed Dec 02 01:53:53 2026
+Quartus II Version : 9.1 Build 222 10/21/2009 SJ Web Edition
+Revision Name : demux14
+Top-level Entity Name : demux14
+Family : Cyclone II
+Device : EP2C5F256C6
+Power Models : Final
+Total Thermal Power Dissipation : 40.88 mW
+Core Dynamic Thermal Power Dissipation : 0.52 mW
+Core Static Thermal Power Dissipation : 18.02 mW
+I/O Thermal Power Dissipation : 22.34 mW
+Power Estimation Confidence : Medium: user provided moderately complete toggle rate data

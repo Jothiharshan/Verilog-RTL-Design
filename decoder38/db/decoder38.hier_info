@@ -1,0 +1,27 @@
+|decoder38
+a => y4~0.IN0
+a => y6~0.IN0
+a => y0~0.IN0
+a => y2~0.IN0
+b => y2~0.IN1
+b => y6~0.IN1
+b => y0~0.IN1
+b => y4~0.IN1
+c => y1~0.IN1
+c => y3~0.IN1
+c => y5~0.IN1
+c => y7~0.IN1
+c => y0~1.IN1
+c => y2~1.IN1
+c => y4~1.IN1
+c => y6~1.IN1
+y0 <= y0~1.DB_MAX_OUTPUT_PORT_TYPE
+y1 <= y1~0.DB_MAX_OUTPUT_PORT_TYPE
+y2 <= y2~1.DB_MAX_OUTPUT_PORT_TYPE
+y3 <= y3~0.DB_MAX_OUTPUT_PORT_TYPE
+y4 <= y4~1.DB_MAX_OUTPUT_PORT_TYPE
+y5 <= y5~0.DB_MAX_OUTPUT_PORT_TYPE
+y6 <= y6~1.DB_MAX_OUTPUT_PORT_TYPE
+y7 <= y7~0.DB_MAX_OUTPUT_PORT_TYPE
+
+

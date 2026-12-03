@@ -1,0 +1,14 @@
+|full_adder
+A => sum~0.IN0
+A => carry~0.IN0
+A => carry~3.IN0
+B => sum~0.IN1
+B => carry~0.IN1
+B => carry~1.IN0
+C => sum~1.IN1
+C => carry~1.IN1
+C => carry~3.IN1
+sum <= sum~1.DB_MAX_OUTPUT_PORT_TYPE
+carry <= carry~4.DB_MAX_OUTPUT_PORT_TYPE
+
+

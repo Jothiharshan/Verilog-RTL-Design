@@ -1,0 +1,19 @@
+|demux14
+y => a~1.IN1
+y => b~1.IN1
+y => c~1.IN1
+y => d~1.IN1
+s1 => c~0.IN0
+s1 => d~0.IN0
+s1 => a~0.IN0
+s1 => b~0.IN0
+s0 => b~0.IN1
+s0 => d~0.IN1
+s0 => a~0.IN1
+s0 => c~0.IN1
+a <= a~1.DB_MAX_OUTPUT_PORT_TYPE
+b <= b~1.DB_MAX_OUTPUT_PORT_TYPE
+c <= c~1.DB_MAX_OUTPUT_PORT_TYPE
+d <= d~1.DB_MAX_OUTPUT_PORT_TYPE
+
+
